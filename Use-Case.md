@@ -1,7 +1,7 @@
 # Bidding
 
 |12                  |                                                      |
-|--------------------|----------------------------:| 
+|--------------------|:----------------------------| 
 |Use Case Name       |BidForItem|
 |Participating Actors|Borrower|
 |Goal                |Borrower bids for an item (dollars per hour)|
