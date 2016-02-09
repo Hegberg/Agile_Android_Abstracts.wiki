@@ -1,7 +1,7 @@
 # Navigation
 1. [Things](https://github.com/Hegberg/Agile_Android_Abstracts/wiki/Use-Case#bidding)
 2. [Status](https://github.com/Hegberg/Agile_Android_Abstracts/wiki/Use-Case#status)
-3. [User Profile](https://github.com/Hegberg/Agile_Android_Abstracts/wiki/Use-Case#bidding)
+3. [User Profile](https://github.com/Hegberg/Agile_Android_Abstracts/wiki/Use-Case#userProfile)
 4. [Searching](https://github.com/Hegberg/Agile_Android_Abstracts/wiki/Use-Case#bidding)
 5. [Bidding](https://github.com/Hegberg/Agile_Android_Abstracts/wiki/Use-Case#bidding)
 6. [Borrowed](https://github.com/Hegberg/Agile_Android_Abstracts/wiki/Use-Case#bidding)
@@ -20,7 +20,26 @@
 |Precondition        |Item that is being looked at exists|
 |Postcondition       |None|
 |Basic Flow          |1. The system shows the Owner and/or the Borrower the status of an item|
-|Exceptions          |	|                                                 
+|Exceptions          |	|
+|Include             ||                                                 
+|Related Artifacts   ||
+
+
+
+### UserProfile
+|7                  |                                                      |
+|--------------------|:----------------------------| 
+|Use Case Name       |Create Profile|
+|Participating Actors|Owner|
+|Goal                |Owner can create a profile with a unique username and a contact information|
+|Trigger             |Owner creates a profile|
+|Precondition        |Owner does not have a profile|
+|Postcondition       |Owner has a profile|
+|Basic Flow          |1. The system gives a user the option to create a profile|
+|                    |2. The user selects to create a profile|
+|                    |3. The user enters a unique username and contact information|
+|Exceptions          |Usernames cannot be duplicated|
+|Include             ||                                                
 |Related Artifacts   ||
 
 
