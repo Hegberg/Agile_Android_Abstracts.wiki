@@ -1,12 +1,12 @@
 # Navigation
-1. [Things]
-2. [Status]
-3. [User Profile]
-4. [Searching]
+1. [Things](https://github.com/Hegberg/Agile_Android_Abstracts/wiki/Use-Case#bidding)
+2. [Status](https://github.com/Hegberg/Agile_Android_Abstracts/wiki/Use-Case#bidding)
+3. [User Profile](https://github.com/Hegberg/Agile_Android_Abstracts/wiki/Use-Case#bidding)
+4. [Searching](https://github.com/Hegberg/Agile_Android_Abstracts/wiki/Use-Case#bidding)
 5. [Bidding](https://github.com/Hegberg/Agile_Android_Abstracts/wiki/Use-Case#bidding)
-6  [Borrowed]
-7. [Returning]
-8. [Offline Behaviour]
+6  [Borrowed](https://github.com/Hegberg/Agile_Android_Abstracts/wiki/Use-Case#bidding)
+7. [Returning](https://github.com/Hegberg/Agile_Android_Abstracts/wiki/Use-Case#bidding)
+8. [Offline Behaviour](https://github.com/Hegberg/Agile_Android_Abstracts/wiki/Use-Case#bidding)
 
 
 
