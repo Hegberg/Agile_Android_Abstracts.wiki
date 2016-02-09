@@ -2,7 +2,7 @@
 1. [Things](https://github.com/Hegberg/Agile_Android_Abstracts/wiki/Use-Case#bidding)
 2. [Status](https://github.com/Hegberg/Agile_Android_Abstracts/wiki/Use-Case#status)
 3. [User Profile](https://github.com/Hegberg/Agile_Android_Abstracts/wiki/Use-Case#userprofile)
-4. [Searching](https://github.com/Hegberg/Agile_Android_Abstracts/wiki/Use-Case#bidding)
+4. [Searching](https://github.com/Hegberg/Agile_Android_Abstracts/wiki/Use-Case#searching)
 5. [Bidding](https://github.com/Hegberg/Agile_Android_Abstracts/wiki/Use-Case#bidding)
 6. [Borrowed](https://github.com/Hegberg/Agile_Android_Abstracts/wiki/Use-Case#bidding)
 7. [Returning](https://github.com/Hegberg/Agile_Android_Abstracts/wiki/Use-Case#bidding)
@@ -11,7 +11,7 @@
 
 
 ### Status
-|6                  |                                                      |
+|6                   |                                                      |
 |--------------------|:----------------------------| 
 |Use Case Name       |View Status|
 |Participating Actors|Owner, Borrower|
@@ -22,12 +22,12 @@
 |Basic Flow          |1. The system shows the Owner and/or the Borrower the status of an item|
 |Exceptions          |	|
 |Include             ||                                                 
-|Related Artifacts   ||
+|Related Artifacts   |02.01.01|
 
 
 
 ### UserProfile
-|7                  |                                                      |
+|7                   |                                                      |
 |--------------------|:----------------------------| 
 |Use Case Name       |Create Profile|
 |Participating Actors|Owner|
@@ -38,9 +38,61 @@
 |Basic Flow          |1. The system gives a user the option to create a profile|
 |                    |2. The user selects to create a profile|
 |                    |3. The user enters a unique username and contact information|
+|                    |4. The system creates the new profile|
 |Exceptions          |Usernames cannot be duplicated|
 |Include             ||                                                
-|Related Artifacts   ||
+|Related Artifacts   |03.01.01|
+
+
+
+|8                   |                                                      |
+|--------------------|:----------------------------| 
+|Use Case Name       |Edit Profile|
+|Participating Actors|Owner|
+|Goal                |Owner can edit their contact information|
+|Trigger             |Owner selects Edit Profile in My Profile|
+|Precondition        |Owner has a profile|
+|Postcondition       |Owner has an updated profile|
+|Basic Flow          |1. The Owner selects the Edit Profile option in My Profile|
+|                    |2. The Owner changes any of their contact information|
+|                    |3. The system updates any changed contact information|
+|Exceptions          ||
+|Include             ||                                                
+|Related Artifacts   |03.02.01|
+
+
+
+|9                   |                                                      |
+|--------------------|:----------------------------| 
+|Use Case Name       |Retrieve Profile Information|
+|Participating Actors|User|
+|Goal                |User can select a Username and retrieve it's Contact Information|
+|Trigger             |User selects a Username|
+|Precondition        |Username visible to select|
+|Postcondition       |None|
+|Basic Flow          |1. The User selects the Username that they want the Contact Information for|
+|                    |2. The selected Users Contact Information is displayed|
+|Exceptions          ||
+|Include             ||                                                
+|Related Artifacts   |03.03.01|
+
+
+###Searching
+|10                  |                                                      |
+|--------------------|:----------------------------| 
+|Use Case Name       |Not Borrowed Search|
+|Participating Actors|User|
+|Goal                |User can search through Non-Borrowed items with keywords|
+|Trigger             |User selects search option for Non-Borrowed items|
+|Precondition        |None|
+|Postcondition       |User gets list of Non-Borrowed items that matches keyword search|
+|Basic Flow          |1. The User selects search option for Non-Borrowed items|
+|                    |2. The user enters keywords to search|
+|                    |3. The system shows list of Non-Borrowed items that matches keyword search|
+|Exceptions          ||
+|Include             ||                                                
+|Related Artifacts   |04.01.01|
+
 
 
 ### Bidding
