@@ -1,6 +1,6 @@
 # Navigation
 1. [Things](https://github.com/Hegberg/Agile_Android_Abstracts/wiki/Use-Case#bidding)
-2. [Status](https://github.com/Hegberg/Agile_Android_Abstracts/wiki/Use-Case#bidding)
+2. [Status](https://github.com/Hegberg/Agile_Android_Abstracts/wiki/Use-Case#Status)
 3. [User Profile](https://github.com/Hegberg/Agile_Android_Abstracts/wiki/Use-Case#bidding)
 4. [Searching](https://github.com/Hegberg/Agile_Android_Abstracts/wiki/Use-Case#bidding)
 5. [Bidding](https://github.com/Hegberg/Agile_Android_Abstracts/wiki/Use-Case#bidding)
