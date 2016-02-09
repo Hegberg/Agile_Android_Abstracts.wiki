@@ -1,5 +1,12 @@
 # Navigation
-1. 
+1. [Things]
+2. [Status]
+3. [User Profile]
+4. [Searching]
+5. [Bidding](https://github.com/Hegberg/Agile_Android_Abstracts/wiki/Use-Case#bidding)
+6  [Borrowed]
+7. [Returning]
+8. [Offline Behaviour]
 
 
 
