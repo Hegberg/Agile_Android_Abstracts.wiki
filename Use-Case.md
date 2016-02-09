@@ -10,8 +10,18 @@
 
 
 
-
-
+### Status
+|6                  |                                                      |
+|--------------------|:----------------------------| 
+|Use Case Name       |View Status|
+|Participating Actors|Owner, Borrower|
+|Goal                |Owner and Borrower can see status of an item|
+|Trigger             |None|
+|Precondition        |Item that is being looked at exists|
+|Postcondition       |None|
+|Basic Flow          |1. The system shows the Owner and/or the Borrower the status of an item|
+|Exceptions          |	|                                                 
+|Related Artifacts   ||
 
 
 ### Bidding
