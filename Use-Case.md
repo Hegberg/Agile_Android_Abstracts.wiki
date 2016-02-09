@@ -80,19 +80,34 @@
 ###Searching
 |10                  |                                                      |
 |--------------------|:----------------------------| 
-|Use Case Name       |Not Borrowed Search|
+|Use Case Name       |Keyword Search|
 |Participating Actors|User|
 |Goal                |User can search through Non-Borrowed items with keywords|
-|Trigger             |User selects search option for Non-Borrowed items|
-|Precondition        |None|
-|Postcondition       |User gets list of Non-Borrowed items that matches keyword search|
-|Basic Flow          |1. The User selects search option for Non-Borrowed items|
-|                    |2. The user enters keywords to search|
-|                    |3. The system shows list of Non-Borrowed items that matches keyword search|
+|Trigger             |User presses button to search|
+|Precondition        |User enters a set of Keywords to search with|
+|Postcondition       |User gets list of Non-Borrowed items whose description contains all the keywords.|
+|Basic Flow          |1. The User enters keywords to search|
+|                    |2. The user presses the search button|
+|                    |3. The system shows list of Non-Borrowed whose description contains all the keywords.|
 |Exceptions          ||
 |Include             ||                                                
 |Related Artifacts   |04.01.01|
 
+
+
+|11                  |                                                      |
+|--------------------|:----------------------------| 
+|Use Case Name       |No Keyword Search|
+|Participating Actors|User|
+|Goal                |User can search through all Non-Borrowed items|
+|Trigger             |User presses button to search|
+|Precondition        |No keywords entered|
+|Postcondition       |User gets list of all Non-Borrowed items with their description, owner username, and status.|
+|Basic Flow          |1. The User presses the search button while leaving the keyword field blank|
+|                    |2. The system shows list of Non-Borrowed items with their description, owner username, and status.|
+|Exceptions          ||
+|Include             ||                                                
+|Related Artifacts   |04.02.01|
 
 
 ### Bidding
