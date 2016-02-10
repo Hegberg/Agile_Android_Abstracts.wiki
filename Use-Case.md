@@ -127,31 +127,33 @@
 |Related Artifacts   |05.01.01|
 
 
-13	
-Use Case Name	PendingBids
-Participating Actors	Borrower
-Goal	List all bids placed 
-Trigger	Listing bids that are pending, have not been declined 
-Precondition	Borrower has past bids
-Postcondition	On success, the description of past bids are displayed, owner
-Username, and the bid
-Basic Flow	1. The system shows the borrower all pending bids
-Exception	1.	No previous bids that are pending
-1.1. The system will display message (No pending bids) and return
-Related Artifacts	05.02.01
+|13	                |               |
+|-----------------------|---------------|
+|Use Case Name	        |PendingBids|
+|Participating Actors	|Borrower|
+|Goal	                |List all bids placed|
+|Trigger	        |Listing bids that are pending, have not been declined|
+|Precondition	        |Borrower has past bids|
+|Postcondition	        |On success, the description of past bids are displayed, owner username, and the bid|
+|Basic Flow 	        |1. The system shows the borrower all pending bids|
+|Exception	        |1. No previous bids that are pending 
+                         1.1. The system will display message (No pending bids) and return|
+|Related Artifacts	|05.02.01|
 
-14	
-Use Case Name	GetBidNotification
-Participating Actors	Owner
-Goal	Notify the owner of a bid placed
-Trigger	Borrower sets a bid on an item owned by the owner
-Precondition	The bid request exists
-Postcondition	Bid notification is sent to the owner
-Basic Flow	1. The system sends a notification to the owner
-Exceptions	  
-Related Artifacts	05.03.01
+|14	                |               |
+|-----------------------|---------------|
+|Use Case Name	        |GetBidNotification|
+|Participating Actors	|Owner|
+|Goal	                |Notify the owner of a bid placed|
+|Trigger	        |Borrower sets a bid on an item owned by the owner|
+|Precondition	        |The bid request exists|
+|Postcondition	        |Bid notification is sent to the owner|
+|Basic Flow	        | 1. The system sends a notification to the owner|
+|Exceptions	        |  |
+|Related Artifacts|	|05.03.01|
 
-15	
+|15	                |               |
+|-----------------------|---------------|
 Use Case Name	ListItemsBidded
 Participating Actors	Owners
 Goal	Display the items that have bids
@@ -165,7 +167,8 @@ Exceptions	1.	The owner has no items
          Screen
 Related Artifacts	05.04.01
 
-16	
+|16	                |               |
+|-----------------------|---------------|	
 Use Case Name	ViewItemBidded
 Participating Actors	Owner
 Goal	View specific item for bid
@@ -177,7 +180,8 @@ Include	  ListItemsForBid
 Related Artifacts	05.05.01
 
 
-17	
+|17	                |               |
+|-----------------------|---------------|
 Use Case Name	AcceptBid
 Participating Actors	Owner
 Goal	Accept a bid on items, bid made by the borrower
@@ -195,7 +199,8 @@ Related Artifacts	05.06.01
 
 
 
-18	
+|18	                |               |
+|-----------------------|---------------|
 Use Case Name	DeclineBid
 Participating Actors	Owner
 Goal	Decline a bid on the owners items proposed by the borrower
@@ -218,16 +223,8 @@ Related Artifacts	05.07.01
 
 
 
-
-
-
-
-
-
-
-
-
-19	
+|19                     |               |
+|-----------------------|---------------|
 Use Case Name	ViewBorrowedItems
 Participating Actors	Borrower 
 Goal	View items that borrower has borrowed (Placed a bid on and the
@@ -240,7 +237,8 @@ Exceptions	1.	If the borrower has no items being borrowed
 1.1. The system will display a message and return to main menu
 Related Artifacts	06.01.01
 
-20	
+|20	                |               |
+|-----------------------|---------------|	
 Use Case Name	ViewItemsBorrowed
 Participating Actors	Owner
 Goal	View items that are being borrowed. (Owner has accepted a bid 
