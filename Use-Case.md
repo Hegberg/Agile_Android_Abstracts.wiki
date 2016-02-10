@@ -182,7 +182,7 @@
 |Trigger	     |The owner accepts the bid|
 |Precondition	     |The item exists and has a bid placed by a borrower|
 |Postcondition	     |The bid is accepted. The status of the item is changed to borrowed. All other bids are declined|
-|Basic Flow	     |1.The user views the item and its bids<br>2.The user is faced with accept or decline bid<br>3.The owner accepts the trade<br>The system creates the transaction|
+|Basic Flow	     |1.The user views the item and its bids<br>2.The user is faced with accept or decline bid<br>3.The owner accepts the trade<br>4.The system creates the transaction|
 |Include             |ViewItemForBid, StatusItem, DeclineBid|
 |Related Artifacts   |05.06.01|
 
