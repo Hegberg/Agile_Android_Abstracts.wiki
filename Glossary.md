@@ -1,12 +1,11 @@
 #Glossary
 
-User: An individual using the WarOnDemand App
-Owner: An individual who is looking to bid their items
-Borrower: An individual who is looking to purchase items from owners
-Bidding: The act where a borrower sets a price for an item
-Notification: A message set to a user
-Bid: The amount of money proposed for an item
-System: The app 
-Items: The goods or services posted by a user
-
+### User: An individual using the WarOnDemand App<br>
+Owner: An individual who is looking to bid their items<br>
+Borrower: An individual who is looking to purchase items from owners<br>
+Bidding: The act where a borrower sets a price for an item<br>
+Notification: A message set to a user<br>
+Bid: The amount of money proposed for an item<br>
+System: The app <br>
+Items: The goods or services posted by a user<br>
 
