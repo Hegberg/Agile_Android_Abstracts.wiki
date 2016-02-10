@@ -243,6 +243,5 @@
 |Precondition	     |The owner has items being borrowed|
 |Postcondition	     |The items are displayed|
 |Basic Flow	     |1.Items are displayed with its description, owner name and username|
-|Exceptions	     |1.If the owner has no items being borrowed|
-|--------------------|1.1. The system will display a message and return to main menu|
+|Exceptions	     |1.If the owner has no items being borrowed <br> 1.1. The system will display a message and return to main menu|
 |Related Artifacts  |06.02.01|
