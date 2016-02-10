@@ -120,9 +120,7 @@
 |Trigger             |Borrower chooses the amount to bid (dollars per hour)|
 |Precondition        |Item that is being bid on exists and is available|
 |Postcondition       |A bidding request is sent to the owner, info is saved to past bids in the borrowers profile|
-|Basic Flow          |1	. The borrower sets a bid amound (dollars per hour)|
-                      2	. A notification is sent to the owner.
-                      3	. The owner will either accept or decline|
+|Basic Flow          |1.The borrower sets a bid amound (dollars per hour)<br>2.A notification is sent to the owner<br>3.The owner will either accept or decline|
 |Exceptions          |	|                                                 
 |Related Artifacts   |05.01.01|
 
@@ -136,8 +134,7 @@
 |Precondition	     |Borrower has past bids|
 |Postcondition	     |On success, the description of past bids are displayed, owner username, and the bid|
 |Basic Flow 	     |1. The system shows the borrower all pending bids|
-|Exception	     |1. No previous bids that are pending 
-                      1.1. The system will display message (No pending bids) and return|
+|Exception	     |1. No previous bids that are pending<br>1.1. The system will display message (No pending bids) and return|
 |Related Artifacts   |05.02.01|
 
 |14	             |               |
@@ -160,10 +157,8 @@
 |Trigger	     |Owner has clicked the view bids button|
 |Precondition	     |The owner has items with bids|
 |Postcondition	     |A list of items and the bid amount is displayed|
-|Basic Flow	     |1.The owner will click the view items button|
-                      2.The list of items with bids will be displayed|
-|Exceptions	     |1. The owner has no items|
-                      1.1. The system displays an error message and returns to main screen|
+|Basic Flow	     |1.The owner will click the view items button<br>2.The list of items with bids will be displayed|
+|Exceptions	     |1. The owner has no items<br>1.1. The system displays an error message and returns to main screen|
 |Related Artifacts   |05.04.01|
 
 |16	             |               |
@@ -187,10 +182,7 @@
 |Trigger	     |The owner accepts the bid|
 |Precondition	     |The item exists and has a bid placed by a borrower|
 |Postcondition	     |The bid is accepted. The status of the item is changed to borrowed. All other bids are declined|
-|Basic Flow	     |1.The user views the item and its bids|
-                      2.The user is faced with accept or decline bid|
-                      3.The owner accepts the trade|
-                      4.The system creates the transaction|
+|Basic Flow	     |1.The user views the item and its bids<br>2.The user is faced with accept or decline bid<br>3.The owner accepts the trade<br>The system creates the transaction|
 |Include             |ViewItemForBid, StatusItem, DeclineBid|
 |Related Artifacts   |05.06.01|
 
@@ -205,10 +197,7 @@
 |Trigger	     |The owner declines the bid|
 |Precondition	     |The item exists and has a bid placed by a borrower|
 |Postcondition	     |The bid is declined|
-|Basic Flow	     |1.The user views the item and its bids
-                      2.The user is faced with accept or decline bid
-                      3.The owner declines the trade
-                      4.The system sends status of bid to borrower|
+|Basic Flow	     |1.The user views the item and its bids <br>2.The user is faced with accept or decline bid <br>3.The owner declines the trade <br>4.The system sends status of bid to borrower|
 |Include	     |ViewItemForBid, StatusBid|
 |Related Artifacts   |05.07.01|
 
@@ -230,8 +219,7 @@
 |Precondition	     |Borrower has items that are borrowed|
 |Postcondition	     |Items are displayed|
 |Basic Flow	     |1. Items are displayed with its description, owner and username|
-|Exceptions	     |1. If the borrower has no items being borrowed|
-|1.1.                |The system will display a message and return to main menu|
+|Exceptions	     |1. If the borrower has no items being borrowed <br>1.1.The system will display a message and return to main menu|
 |Related Artifacts   |06.01.01|
 
 |20	             |               |
