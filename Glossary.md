@@ -1,6 +1,6 @@
 #Glossary
 
-### User: An individual using the WarOnDemand App<br>
+User: An individual using the WarOnDemand App<br>
 Owner: An individual who is looking to bid their items<br>
 Borrower: An individual who is looking to purchase items from owners<br>
 Bidding: The act where a borrower sets a price for an item<br>
