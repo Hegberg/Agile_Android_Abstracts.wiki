@@ -8,6 +8,77 @@
 7. [Returning](https://github.com/Hegberg/Agile_Android_Abstracts/wiki/Use-Case#bidding)
 8. [Offline Behaviour](https://github.com/Hegberg/Agile_Android_Abstracts/wiki/Use-Case#bidding)
 
+### Things
+|1                   |                                                      |
+|--------------------|:----------------------------| 
+|Use Case Name       |AddItem|
+|Participating Actors|Owner|
+|Goal                |Owner can add an item with a description to his list of items. |
+|Trigger             |Owner chooses to add an item.|
+|Precondition        |None|
+|Postcondition       |Item is added to Owner's list of items|
+|Basic Flow          |1. The Owner adds an item.|
+|                    |2. The Owner inputs a description of the item.|
+|Exceptions          |Description is blank.	|
+|Include             ||                                                 
+|Related Artifacts   |01.01.01|
+
+|2                   |                                                      |
+|--------------------|:----------------------------| 
+|Use Case Name       |ViewListofItems|
+|Participating Actors|Owner|
+|Goal                |Owner can view a list of all their items, with descriptions and status'.|
+|Trigger             |Owner clicks to view a list of all his items.|
+|Precondition        |Owner has items|
+|Postcondition       |Owner sees a list of all his items.|
+|Basic Flow          |1. The Owner clicks to view all his items.|
+|                    |2. The system displays a list of all of the Owner's items, with descriptions and status'.|
+|Exceptions          |	|
+|Include             ||                                                 
+|Related Artifacts   |01.02.01|
+
+|3                   |                                                      |
+|--------------------|:----------------------------| 
+|Use Case Name       |ViewItem|
+|Participating Actors|Owner|
+|Goal                |Owner can view a specific item, and its description and status.|
+|Trigger             |Owner clicks on a specific item to view.|
+|Precondition        |Specific item exists.|
+|Postcondition       |Owner sees the item, along with its description and status.|
+|Basic Flow          |1. Owner clicks on a specific item to view.|
+|                    |2. The system displays the item with its description and status.|
+|Exceptions          |	|
+|Include             |ViewListofItems|                                                 
+|Related Artifacts   |01.03.01|
+
+|4                   |                                                      |
+|--------------------|:----------------------------| 
+|Use Case Name       |EditItem|
+|Participating Actors|Owner|
+|Goal                |Owner can edit an item in his list of items.|
+|Trigger             |Owner clicks edit on one of his items.|
+|Precondition        |Owner has an item to edit.|
+|Postcondition       |The item is updated to match changes.|
+|Basic Flow          |1. The Owner clicks on an item to edit.|
+|                    |2. The Owner edits the item.|
+|                    |3. The system then shows the item after the current changes.|
+|Exceptions          |	|
+|Include             |ViewListofItems, ViewItem|                                                 
+|Related Artifacts   |01.04.01|
+
+|5                   |                                                      |
+|--------------------|:----------------------------| 
+|Use Case Name       |DeleteItem|
+|Participating Actors|Owner|
+|Goal                |Owner may delete an item from his list of things.|
+|Trigger             |The user clicks to delete one of his items in his list of items.|
+|Precondition        |The user has items.|
+|Postcondition       |The selected item is deleted.|
+|Basic Flow          |1. The User clicks delete on one of his items.|
+|Exceptions          |1. The current item is currently being borrowed by another user.<br>1.1. The system displays an error message and does not delete the item	|
+|Include             |ViewListofItems|                                                 
+|Related Artifacts   |01.05.01|
+
 
 
 ### Status
@@ -233,3 +304,35 @@
 |Basic Flow	     |1.Items are displayed with its description, owner name and username|
 |Exceptions	     |1.If the owner has no items being borrowed <br> 1.1. The system will display a message and return to main menu|
 |Related Artifacts  |06.02.01|
+
+### Returning
+|21                   |                                                      |
+|--------------------|:----------------------------| 
+|Use Case Name       |MakeAvailable|
+|Participating Actors|Owner|
+|Goal                |The owner can set an item of theirs that is currently being borrowed to be available when returned. |
+|Trigger             |Owner selects a borrowed item of theirs to be available when returned.|
+|Precondition        |Item exists, is currently borrowed, and the Owner owns the item.|
+|Postcondition       |Item will be set to available when it is returned| 
+|Basic Flow          |1. The Owner selects one of his items being borrowed.|
+|                    |2. The Owner sets the borrowed item to be available when returned.|
+|                    |3. When the item is returned, the system sets its status to available.|
+|Exceptions          ||
+|Include             |ViewListofItems, ViewItemsBorrowed|                                                 
+|Related Artifacts   |07.01.01|
+
+### Offline Behaviour
+|21                   |                                                      |
+|--------------------|:----------------------------| 
+|Use Case Name       |AddItemWhenOffline|
+|Participating Actors|Owner|
+|Goal                |The Owner can create items when offline, and then add them to their list of items when online,|
+|Trigger             |Owner adds an item when offline.|
+|Precondition        |The user is offline.|
+|Postcondition       |Item will be added to Owner's list of items.| 
+|Basic Flow          |1. The Owner tries to add an item when offline.|
+|                    |2. When the Owner regains connectivity, the system prompts the Owner to push the items they created when offline.|
+|                    |3. When pushed, the items are added to the Owner's list of items.|
+|Exceptions          ||
+|Include             |Add Item|                                                 
+|Related Artifacts   |08.01.01|
