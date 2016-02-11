@@ -21,7 +21,7 @@
 |                    |2. The Owner inputs a description of the item.|
 |Exceptions          |Description is blank.	|
 |Include             ||                                                 
-|Related Artifacts   |01.01.01|
+|User Story          |01.01.01|
 
 |2                   |                                                      |
 |--------------------|:----------------------------| 
@@ -35,7 +35,7 @@
 |                    |2. The system displays a list of all of the Owner's items, with descriptions and status'.|
 |Exceptions          |	|
 |Include             ||                                                 
-|Related Artifacts   |01.02.01|
+|User Story          |01.02.01|
 
 |3                   |                                                      |
 |--------------------|:----------------------------| 
@@ -49,7 +49,7 @@
 |                    |2. The system displays the item with its description and status.|
 |Exceptions          |	|
 |Include             |ViewListofItems|                                                 
-|Related Artifacts   |01.03.01|
+|User Story          |01.03.01|
 
 |4                   |                                                      |
 |--------------------|:----------------------------| 
@@ -64,7 +64,7 @@
 |                    |3. The system then shows the item after the current changes.|
 |Exceptions          |	|
 |Include             |ViewListofItems, ViewItem|                                                 
-|Related Artifacts   |01.04.01|
+|User Story          |01.04.01|
 
 |5                   |                                                      |
 |--------------------|:----------------------------| 
@@ -77,7 +77,7 @@
 |Basic Flow          |1. The User clicks delete on one of his items.|
 |Exceptions          |1. The current item is currently being borrowed by another user.<br>1.1. The system displays an error message and does not delete the item	|
 |Include             |ViewListofItems|                                                 
-|Related Artifacts   |01.05.01|
+|User Story          |01.05.01|
 
 
 
@@ -93,7 +93,7 @@
 |Basic Flow          |1. The system shows the Owner and/or the Borrower the status of an item|
 |Exceptions          |	|
 |Include             ||                                                 
-|Related Artifacts   |02.01.01|
+|User Story          |02.01.01|
 
 
 
@@ -112,7 +112,7 @@
 |                    |4. The system creates the new profile|
 |Exceptions          |Usernames cannot be duplicated|
 |Include             ||                                                
-|Related Artifacts   |03.01.01|
+|User Story          |03.01.01|
 
 
 
@@ -129,7 +129,7 @@
 |                    |3. The system updates any changed contact information|
 |Exceptions          ||
 |Include             ||                                                
-|Related Artifacts   |03.02.01|
+|User Story          |03.02.01|
 
 
 
@@ -145,7 +145,7 @@
 |                    |2. The selected Users Contact Information is displayed|
 |Exceptions          ||
 |Include             ||                                                
-|Related Artifacts   |03.03.01|
+|User Story          |03.03.01|
 
 
 ###Searching
@@ -162,7 +162,7 @@
 |                    |3. The system shows list of Non-Borrowed whose description contains all the keywords.|
 |Exceptions          ||
 |Include             ||                                                
-|Related Artifacts   |04.01.01|
+|User Story          |04.01.01|
 
 
 
@@ -178,7 +178,7 @@
 |                    |2. The system shows list of Non-Borrowed items with their description, owner username, and status.|
 |Exceptions          ||
 |Include             ||                                                
-|Related Artifacts   |04.02.01|
+|User Story          |04.02.01|
 
 
 ### Bidding
@@ -193,7 +193,7 @@
 |Postcondition       |A bidding request is sent to the owner, info is saved to past bids in the borrowers profile|
 |Basic Flow          |1.The borrower sets a bid amound (dollars per hour)<br>2.A notification is sent to the owner<br>3.The owner will either accept or decline|
 |Exceptions          |	|                                                 
-|Related Artifacts   |05.01.01|
+|User Story          |05.01.01|
 
 
 |13	             |               |
@@ -206,7 +206,7 @@
 |Postcondition	     |On success, the description of past bids are displayed, owner username, and the bid|
 |Basic Flow 	     |1. The system shows the borrower all pending bids|
 |Exception	     |1. No previous bids that are pending<br>1.1. The system will display message (No pending bids) and return|
-|Related Artifacts   |05.02.01|
+|User Story          |05.02.01|
 
 |14	             |               |
 |--------------------|---------------|
@@ -218,7 +218,7 @@
 |Postcondition	     |Bid notification is sent to the owner|
 |Basic Flow	     | 1. The system sends a notification to the owner|
 |Exceptions	     |  |
-|Related Artifacts   |05.03.01|
+|User Story          |05.03.01|
 
 |15	             |               |
 |--------------------|---------------|
@@ -230,7 +230,7 @@
 |Postcondition	     |A list of items and the bid amount is displayed|
 |Basic Flow	     |1.The owner will click the view items button<br>2.The list of items with bids will be displayed|
 |Exceptions	     |1. The owner has no items<br>1.1. The system displays an error message and returns to main screen|
-|Related Artifacts   |05.04.01|
+|User Story          |05.04.01|
 
 |16	             |               |
 |--------------------|---------------|	
@@ -242,7 +242,7 @@
 |Postcondition	     |The items information is displayed|
 |Basic Flow	     |1. The system displays the items information|
 |Include	     |ListItemsForBid|
-|Related Artifacts   |05.05.01|
+|User Story          |05.05.01|
 
 
 |17	             |               |
@@ -255,7 +255,7 @@
 |Postcondition	     |The bid is accepted. The status of the item is changed to borrowed. All other bids are declined|
 |Basic Flow	     |1.The user views the item and its bids<br>2.The user is faced with accept or decline bid<br>3.The owner accepts the trade<br>4.The system creates the transaction|
 |Include             |ViewItemForBid, StatusItem, DeclineBid|
-|Related Artifacts   |05.06.01|
+|User Story          |05.06.01|
 
 
 
@@ -270,7 +270,7 @@
 |Postcondition	     |The bid is declined|
 |Basic Flow	     |1.The user views the item and its bids <br>2.The user is faced with accept or decline bid <br>3.The owner declines the trade <br>4.The system sends status of bid to borrower|
 |Include	     |ViewItemForBid, StatusBid|
-|Related Artifacts   |05.07.01|
+|User Story          |05.07.01|
 
 
 
@@ -291,7 +291,7 @@
 |Postcondition	     |Items are displayed|
 |Basic Flow	     |1. Items are displayed with its description, owner and username|
 |Exceptions	     |1. If the borrower has no items being borrowed <br>1.1.The system will display a message and return to main menu|
-|Related Artifacts   |06.01.01|
+|User Story          |06.01.01|
 
 |20	             |               |
 |--------------------|---------------|	
@@ -303,7 +303,7 @@
 |Postcondition	     |The items are displayed|
 |Basic Flow	     |1.Items are displayed with its description, owner name and username|
 |Exceptions	     |1.If the owner has no items being borrowed <br> 1.1. The system will display a message and return to main menu|
-|Related Artifacts  |06.02.01|
+|User Story          |06.02.01|
 
 ### Returning
 |21                   |                                                      |
@@ -319,7 +319,7 @@
 |                    |3. When the item is returned, the system sets its status to available.|
 |Exceptions          ||
 |Include             |ViewListofItems, ViewItemsBorrowed|                                                 
-|Related Artifacts   |07.01.01|
+|User Story          |07.01.01|
 
 ### Offline Behaviour
 |21                   |                                                      |
@@ -335,4 +335,4 @@
 |                    |3. When pushed, the items are added to the Owner's list of items.|
 |Exceptions          ||
 |Include             |Add Item|                                                 
-|Related Artifacts   |08.01.01|
+|User Story          |08.01.01|
