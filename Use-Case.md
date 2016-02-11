@@ -1,12 +1,12 @@
 # Navigation
-1. [Things](https://github.com/Hegberg/Agile_Android_Abstracts/wiki/Use-Case#bidding)
+1. [Things](https://github.com/Hegberg/Agile_Android_Abstracts/wiki/Use-Case#things)
 2. [Status](https://github.com/Hegberg/Agile_Android_Abstracts/wiki/Use-Case#status)
 3. [User Profile](https://github.com/Hegberg/Agile_Android_Abstracts/wiki/Use-Case#userprofile)
 4. [Searching](https://github.com/Hegberg/Agile_Android_Abstracts/wiki/Use-Case#searching)
 5. [Bidding](https://github.com/Hegberg/Agile_Android_Abstracts/wiki/Use-Case#bidding)
 6. [Borrowed](https://github.com/Hegberg/Agile_Android_Abstracts/wiki/Use-Case#borrowed)
-7. [Returning](https://github.com/Hegberg/Agile_Android_Abstracts/wiki/Use-Case#bidding)
-8. [Offline Behaviour](https://github.com/Hegberg/Agile_Android_Abstracts/wiki/Use-Case#bidding)
+7. [Returning](https://github.com/Hegberg/Agile_Android_Abstracts/wiki/Use-Case#returning)
+8. [Offline Behaviour](https://github.com/Hegberg/Agile_Android_Abstracts/wiki/Use-Case#offlinebehaviour)
 
 ### Things
 |1                   |                                                      |
@@ -321,7 +321,7 @@
 |Include             |ViewListofItems, ViewItemsBorrowed|                                                 
 |User Story          |07.01.01|
 
-### Offline Behaviour
+### OfflineBehaviour
 |21                   |                                                      |
 |--------------------|:----------------------------| 
 |Use Case Name       |AddItemWhenOffline|
