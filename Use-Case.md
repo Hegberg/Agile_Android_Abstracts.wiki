@@ -110,7 +110,8 @@
 |                    |2. The user selects to create a profile|
 |                    |3. The user enters a unique username and contact information|
 |                    |4. The system creates the new profile|
-|Exceptions          |Usernames cannot be duplicated|
+|Exceptions          |Usernames cannot be duplicates|
+|                    |Contact information needs to be in proper format|
 |Include             ||                                                
 |User Story          |03.01.01|
 
@@ -127,7 +128,7 @@
 |Basic Flow          |1. The Owner selects the Edit Profile option in My Profile|
 |                    |2. The Owner changes any of their contact information|
 |                    |3. The system updates any changed contact information|
-|Exceptions          ||
+|Exceptions          |Contact information needs to be in proper format|
 |Include             ||                                                
 |User Story          |03.02.01|
 
@@ -158,7 +159,7 @@
 |Precondition        |User enters a set of Keywords to search with|
 |Postcondition       |User gets list of Non-Borrowed items whose description contains all the keywords.|
 |Basic Flow          |1. The User enters keywords to search|
-|                    |2. The user presses the search button|
+|                    |2. The User presses the search button|
 |                    |3. The system shows list of Non-Borrowed whose description contains all the keywords.|
 |Exceptions          ||
 |Include             ||                                                
