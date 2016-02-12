@@ -19,7 +19,7 @@
 |Postcondition       |Item is added to Owner's list of items|
 |Basic Flow          |1. The Owner adds an item.|
 |                    |2. The Owner inputs a description of the item.|
-|Exceptions          |Description is blank.	|
+|Exceptions          ||
 |Include             ||                                                 
 |User Story          |01.01.01|
 
