@@ -1,5 +1,5 @@
 ### Navigate this page:
-1. [Project Part 3]((https://github.com/Hegberg/Agile_Android_Abstracts/wiki/Release-Plan#project-part-3)
+1. [Project Part 3](https://github.com/Hegberg/Agile_Android_Abstracts/wiki/Release-Plan#project-part-3)
 2. [Project Part 4](#release-planning-for-project-4)
 3. [Project Part 5](#release-planning-for-project-5-full-prototype)
 
