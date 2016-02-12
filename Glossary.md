@@ -1,7 +1,7 @@
 #Glossary
 
 ### User: <br>
-    An individual using the WarOnDemand App<br>
+    An individual using the WarOnDemand App
 ### Owner: <br>    
     An individual who is looking to bid their items<br>
 ### Borrower: <br>
