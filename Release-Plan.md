@@ -1,7 +1,7 @@
 ### Navigate this page:
-1. [RP-Project 3](#release-planning-for-project-3)
-2. [RP-Project 4](#release-planning-for-project-4)
-3. [RP-Project 5](#release-planning-for-project-5-full-prototype)
+1. [Project Part 3](#release-planning-for-project-3)
+2. [Project Part 4](#release-planning-for-project-4)
+3. [Project Part 5](#release-planning-for-project-5-full-prototype)
 
 ###Release Plan
 
