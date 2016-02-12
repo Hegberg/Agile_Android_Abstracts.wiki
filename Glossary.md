@@ -16,3 +16,5 @@
     The app 
 ### Items: <br>
     The goods or services posted by a user
+### Status: <br>
+    The availability of an item. e.g. borrowed, available
