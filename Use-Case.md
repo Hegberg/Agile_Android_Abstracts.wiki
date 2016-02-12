@@ -162,7 +162,7 @@
 |                    |2. The User presses the search button|
 |                    |3. The system shows list of Non-Borrowed whose description contains all the keywords.|
 |Exceptions          ||
-|Include             ||                                                
+|Include             |ListOfAllItems|                                                
 |User Story          |04.01.01|
 
 
@@ -178,7 +178,7 @@
 |Basic Flow          |1. The User presses the search button while leaving the keyword field blank|
 |                    |2. The system shows list of Non-Borrowed items with their description, owner username, and status.|
 |Exceptions          ||
-|Include             ||                                                
+|Include             |ListOfAllItems|                                                
 |User Story          |04.02.01|
 
 
