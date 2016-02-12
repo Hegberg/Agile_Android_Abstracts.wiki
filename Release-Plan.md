@@ -14,12 +14,15 @@ Finish Object-Oriented Analysis and Design - Finish by Feb 20 2016, Due Oct 26th
 TA Feedback - Finish by Feb 26 2016 - Take the feedback for Project Part 3 into consideration and make any tweaks and changes to it.
 
 #Things:
-**Finished by Mar 14 2016 - As a user I should be able to add an item, view my items, edit my items or delete any of my items
-* create an account that contains your information and inventory
-* 
+Finished by Mar 14 2016 - As a Owner I should be able to
+* Add an item
+* View my items
+* View a specific item
+* Edit my items
+* Delete any of my items
 
-###Inventory:
-
-
+#Status:
+Finished by Mar 16 2016 - As a Owner or User i should be able to
+* See the status of an item
 
 ###Project Part 5
