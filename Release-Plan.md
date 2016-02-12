@@ -10,10 +10,10 @@ TA Feedback - Finish by Feb 18 2016 - Take the feedback for Project Part 2 into 
 
 Finish Object-Oriented Analysis and Design - Finish by Feb 20 2016, Due Oct 26th 2015 - Plan the initial UML class diagram which will encompass all the important classes and relationships within our app.
 
-###Project Part 4
+##Project Part 4
 TA Feedback - Finish by Feb 26 2016 - Take the feedback for Project Part 3 into consideration and make any tweaks and changes to it.
 
-#Things:
+###Things:
 Finished by Mar 14 2016 - As a Owner I should be able to
 * Add an item
 * View my items
@@ -21,7 +21,7 @@ Finished by Mar 14 2016 - As a Owner I should be able to
 * Edit my items
 * Delete any of my items
 
-#Status:
+###Status:
 Finished by Mar 16 2016 - As a Owner or User i should be able to
 * See the status of an item
 
