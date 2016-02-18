@@ -208,7 +208,7 @@
 |Trigger	     |Listing bids that are pending, have not been declined|
 |Precondition	     |Borrower has past bids|
 |Postcondition	     |On success, the description of past bids are displayed, owner username, and the bid|
-|Basic Flow 	     |1. The system shows the borrower all pending bids|
+|Basic Flow 	     |1. The user clicks button to show all of the bids placed that have not been declined<br> 2.The system shows the borrower all pending bids|
 |Exception	     |1. No previous bids that are pending<br>1.1. The system will display message (No pending bids) and return|
 |User Story          |05.02.01|
 
@@ -220,7 +220,7 @@
 |Trigger	     |Borrower sets a bid on an item owned by the owner|
 |Precondition	     |The bid request exists|
 |Postcondition	     |Bid notification is sent to the owner|
-|Basic Flow	     | 1. The system sends a notification to the owner|
+|Basic Flow	     | 1. A user places a bid on an item<br>2. The system sends a notification to the owner of that item|
 |Exceptions	     |  |
 |User Story          |05.03.01|
 
@@ -245,7 +245,7 @@
 |Precondition	     |The item exists|
 |Postcondition	     |The items information is displayed|
 |Basic Flow	     |1. The user clicks on an item that they have put up for a bid<br>2.The system displays the items information|
-|Include	     |ListItemsForBid|
+|Include	     |ListItemsBidded|
 |User Story          |05.05.01|
 
 
@@ -258,7 +258,7 @@
 |Precondition	     |The item exists and has a bid placed by a borrower|
 |Postcondition	     |The bid is accepted. The status of the item is changed to borrowed. All other bids are declined      |
 |Basic Flow	     |1.The user views the item and its bids<br>2.The user is faced with accept or decline bid<br>3.The owner accepts the trade<br>4.The system creates the transaction|
-|Include             |ViewItemForBid, StatusItem, DeclineBid|
+|Include             |ViewItemBidded,DeclineBid|
 |User Story          |05.06.01|
 
 
