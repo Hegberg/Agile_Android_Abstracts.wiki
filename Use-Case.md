@@ -216,7 +216,7 @@
 |--------------------|-------------------------------------------------------------------------------------|
 |Use Case Name	     |GetBidNotification|
 |Participating Actors|Owner|
-|Goal	             |Notify the owner of a bid placed|
+|Goal	             |Notify the owner of a bid placed                                                                     |
 |Trigger	     |Borrower sets a bid on an item owned by the owner|
 |Precondition	     |The bid request exists|
 |Postcondition	     |Bid notification is sent to the owner|
@@ -233,15 +233,15 @@
 |Precondition	     |The owner has items with bids|
 |Postcondition	     |A list of items and the bid amount is displayed|
 |Basic Flow	     |1.The owner will click the view items button<br>2.The list of items with bids will be displayed       |
-|Exceptions	     |1. The owner has no items<br>1.1. The system displays an error message and returns to main screen|
+|Exceptions	     |1. The owner has no items<br>1.1. The system displays an error message and returns to main screen    |
 |User Story          |05.04.01|
 
 |16	             |               |
-|--------------------|------------------------------------------------------------------------------------------------------|	
+|--------------------|---------------|	
 |Use Case Name	     |ViewItemBidded |
 |Participating Actors|Owner |
 |Goal	             |View specific item for bid|
-|Trigger	     |Owner chooses a specific item from a list of items|
+|Trigger	     |Owner chooses a specific item from a list of items                                                     |
 |Precondition	     |The item exists|
 |Postcondition	     |The items information is displayed|
 |Basic Flow	     |1. The system displays the items information|
@@ -250,13 +250,13 @@
 
 
 |17	             |               |
-|--------------------|------------------------------------------------------------------------------------------------------|
+|--------------------|---------------|
 |Use Case Name	     |AcceptBid|
 |Participating Actors|Owner|
 |Goal	             |Accept a bid on items, bid made by the borrower|
 |Trigger	     |The owner accepts the bid|
 |Precondition	     |The item exists and has a bid placed by a borrower|
-|Postcondition	     |The bid is accepted. The status of the item is changed to borrowed. All other bids are declined|
+|Postcondition	     |The bid is accepted. The status of the item is changed to borrowed. All other bids are declined      |
 |Basic Flow	     |1.The user views the item and its bids<br>2.The user is faced with accept or decline bid<br>3.The owner accepts the trade<br>4.The system creates the transaction|
 |Include             |ViewItemForBid, StatusItem, DeclineBid|
 |User Story          |05.06.01|
@@ -272,7 +272,7 @@
 |Trigger	     |The owner declines the bid|
 |Precondition	     |The item exists and has a bid placed by a borrower|
 |Postcondition	     |The bid is declined|
-|Basic Flow	     |1.The user views the item and its bids <br>2.The user is faced with accept or decline bid <br>3.The owner declines the trade <br>4.The system sends status of bid to borrower|
+|Basic Flow	     |1.The user views the item and its bids <br>2.The user is faced with accept or decline bid <br>3.The owner declines the trade <br>4.The system sends status of bid to borrower                                                   |
 |Include	     |ViewItemForBid, StatusBid|
 |User Story          |05.07.01|
 
