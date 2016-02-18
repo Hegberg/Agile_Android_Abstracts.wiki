@@ -216,7 +216,7 @@
 |--------------------|-------------------------------------------------------------------------------------|
 |Use Case Name	     |GetBidNotification|
 |Participating Actors|Owner|
-|Goal	             |Notify the owner of a bid placed                                                                     |
+|Goal	             |Notify the owner of a bid placed|
 |Trigger	     |Borrower sets a bid on an item owned by the owner|
 |Precondition	     |The bid request exists|
 |Postcondition	     |Bid notification is sent to the owner|
@@ -241,7 +241,7 @@
 |Use Case Name	     |ViewItemBidded |
 |Participating Actors|Owner |
 |Goal	             |View specific item for bid|
-|Trigger	     |Owner chooses a specific item from a list of items                                                     |
+|Trigger	     |Owner chooses a specific item from a list of items|
 |Precondition	     |The item exists|
 |Postcondition	     |The items information is displayed|
 |Basic Flow	     |1. The system displays the items information|
