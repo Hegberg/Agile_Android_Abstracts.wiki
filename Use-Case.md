@@ -244,7 +244,7 @@
 |Trigger	     |Owner chooses a specific item from a list of items|
 |Precondition	     |The item exists|
 |Postcondition	     |The items information is displayed|
-|Basic Flow	     |1. The system displays the items information|
+|Basic Flow	     |1. The user clicks on an item that they have put up for a bid<br>2.The system displays the items information|
 |Include	     |ListItemsForBid|
 |User Story          |05.05.01|
 
