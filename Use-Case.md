@@ -266,7 +266,7 @@
 
 |18	             |               |
 |--------------------|---------------|
-|Use Case Name	     |DeclineBid|
+|Use Case Name	     |DeclineBid                                                                                          .|
 |Participating Actors|Owner|
 |Goal	             |Decline a bid on the owners items proposed by the borrower|
 |Trigger	     |The owner declines the bid|
