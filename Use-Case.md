@@ -293,7 +293,7 @@
 |Trigger	     |The borrow chooses to view current items being borrowed|
 |Precondition	     |Borrower has items that are borrowed|
 |Postcondition	     |Items are displayed|
-|Basic Flow	     |1. Items are displayed with its description, owner and username|
+|Basic Flow	     |1. The borrower chooses to view the items they are borrowing<br>2. Items are displayed with its description, owner and username|
 |Exceptions	     |1. If the borrower has no items being borrowed <br>1.1.The system will display a message and return to main menu|
 |User Story          |06.01.01|
 
@@ -305,7 +305,7 @@
 |Trigger	     |The owner chooses to view items of theirs being borrowed|
 |Precondition	     |The owner has items being borrowed|
 |Postcondition	     |The items are displayed|
-|Basic Flow	     |1.Items are displayed with its description, owner name and username|
+|Basic Flow	     |1. The owner chooses to display the items they have being borrowed.<br>2. Items are displayed with its description, owner name and username|
 |Exceptions	     |1.If the owner has no items being borrowed <br> 1.1. The system will display a message and return to main menu|
 |User Story          |06.02.01|
 
