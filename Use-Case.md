@@ -187,7 +187,7 @@
 
 ### Bidding
 
-|12                  |                                                      |
+|12                  |                                                        |
 |--------------------|:----------------------------| 
 |Use Case Name       |BidForItem|
 |Participating Actors|Borrower|
@@ -212,7 +212,7 @@
 |Exception	     |1. No previous bids that are pending<br>1.1. The system will display message (No pending bids) and return|
 |User Story          |05.02.01|
 
-|14	             |                                                         |
+|14	             |                                                                                                    |
 |--------------------|-------------------------------------------------------------------------------------|
 |Use Case Name	     |GetBidNotification|
 |Participating Actors|Owner|
@@ -273,7 +273,7 @@
 |Precondition	     |The item exists and has a bid placed by a borrower|
 |Postcondition	     |The bid is declined|
 |Basic Flow	     |1.The user views the item and its bids <br>2.The user is faced with accept or decline bid <br>3.The owner declines the trade <br>4.The system sends status of bid to borrower|
-|Include	     |ViewItemForBid, StatusBid|
+|Include	     |ViewItemBidded, StatusBid|
 |User Story          |05.07.01|
 
 
