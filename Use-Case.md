@@ -272,7 +272,7 @@
 |Trigger	     |The owner declines the bid|
 |Precondition	     |The item exists and has a bid placed by a borrower|
 |Postcondition	     |The bid is declined|
-|Basic Flow	     |1.The user views the item and its bids <br>2.The user is faced with accept or decline bid <br>3.The owner declines the trade <br>4.The system sends status of bid to borrower                                                   .|
+|Basic Flow	     |1.The user views the item and its bids <br>2.The user is faced with accept or decline bid <br>3.The owner declines the trade <br>4.The system sends status of bid to borrower|
 |Include	     |ViewItemForBid, StatusBid|
 |User Story          |05.07.01|
 
