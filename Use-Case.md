@@ -212,8 +212,8 @@
 |Exception	     |1. No previous bids that are pending<br>1.1. The system will display message (No pending bids) and return|
 |User Story          |05.02.01|
 
-|14	             |               |
-|--------------------|---------------|
+|14	             |                                                         |
+|--------------------|-------------------------------------------------------------------------------------|
 |Use Case Name	     |GetBidNotification|
 |Participating Actors|Owner|
 |Goal	             |Notify the owner of a bid placed|
@@ -232,12 +232,12 @@
 |Trigger	     |Owner has clicked the view bids button|
 |Precondition	     |The owner has items with bids|
 |Postcondition	     |A list of items and the bid amount is displayed|
-|Basic Flow	     |1.The owner will click the view items button<br>2.The list of items with bids will be displayed|
+|Basic Flow	     |1.The owner will click the view items button<br>2.The list of items with bids will be displayed       |
 |Exceptions	     |1. The owner has no items<br>1.1. The system displays an error message and returns to main screen|
 |User Story          |05.04.01|
 
 |16	             |               |
-|--------------------|---------------|	
+|--------------------|------------------------------------------------------------------------------------------------------|	
 |Use Case Name	     |ViewItemBidded |
 |Participating Actors|Owner |
 |Goal	             |View specific item for bid|
@@ -250,7 +250,7 @@
 
 
 |17	             |               |
-|--------------------|---------------|
+|--------------------|------------------------------------------------------------------------------------------------------|
 |Use Case Name	     |AcceptBid|
 |Participating Actors|Owner|
 |Goal	             |Accept a bid on items, bid made by the borrower|
