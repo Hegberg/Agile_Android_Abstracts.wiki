@@ -23,8 +23,11 @@
 |                    |1.1 The Systems tells the Owner that they must have a name, and then goes back to the input field.|
 |                    |2. The Owner inputs a blank description. |
 |                    |2.1. The system tells the Owner that they must have a description, and then goes back to the input field |
+|                    |3 The Owner attempts to add an item while Offline. |
+|                    |3.1. The system informs the Owner that their item will be added once they regain online connectivity. |
+|                    |3.2. When the owner regains connectivity, the system prompts them if they would like to confirm the additions they made when offline.  |
 |Include             ||                                                 
-|User Story          |01.01.01|
+|User Story          |01.01.01, 08.01.01|
 
 |2                   |                                                      |
 |--------------------|:----------------------------| 
@@ -32,7 +35,7 @@
 |Participating Actors|Owner|
 |Goal                |Owner can view a list of all their items, with descriptions and status'.|
 |Trigger             |Owner clicks to view a list of all his items.|
-|Precondition        |Owner has items|
+|Precondition        ||
 |Postcondition       |Owner sees a list of all his items.|
 |Basic Flow          |1. The Owner clicks to view all his items.|
 |                    |2. The system displays a list of all of the Owner's items, with descriptions and status'.|
@@ -325,18 +328,3 @@
 |Include             |ViewListofItems, ViewItemsBorrowed|                                                 
 |User Story          |07.01.01|
 
-### OfflineBehaviour
-|21                   |                                                      |
-|--------------------|:----------------------------| 
-|Use Case Name       |AddItemWhenOffline|
-|Participating Actors|Owner|
-|Goal                |The Owner can create items when offline, and then add them to their list of items when online,|
-|Trigger             |Owner adds an item when offline.|
-|Precondition        |The user is offline.|
-|Postcondition       |Item will be added to Owner's list of items.| 
-|Basic Flow          |1. The Owner tries to add an item when offline.|
-|                    |2. When the Owner regains connectivity, the system prompts the Owner to push the items they created when offline.|
-|                    |3. When pushed, the items are added to the Owner's list of items.|
-|Exceptions          ||
-|Include             |Add Item|                                                 
-|User Story          |08.01.01|
