@@ -6,7 +6,7 @@
 5. [Bidding](https://github.com/Hegberg/Agile_Android_Abstracts/wiki/Use-Case#bidding)
 6. [Borrowed](https://github.com/Hegberg/Agile_Android_Abstracts/wiki/Use-Case#borrowed)
 7. [Returning](https://github.com/Hegberg/Agile_Android_Abstracts/wiki/Use-Case#returning)
-8. [Offline Behaviour](https://github.com/Hegberg/Agile_Android_Abstracts/wiki/Use-Case#offlinebehaviour)
+
 
 ### Things
 |1                   |                                                      |
@@ -26,6 +26,23 @@
 |                    |3 The Owner attempts to add an item while Offline. |
 |                    |3.1. The system informs the Owner that their item will be added once they regain online connectivity. |
 |                    |3.2. When the owner regains connectivity, the system prompts them if they would like to confirm the additions they made when offline.  |
+|                    |4. The Owner cancels adding an item.|
+|                    |4.1 System prompts for confirmation.|
+|                    |4.2 System returns Owner to previous screen.|
+|Test                |T1: Add Item Correctness|
+|                    |T1.1 Fill input with proper values and add item.|
+|                    |T1.2 Verify the item is populated in the item list.|
+|                    |T2: Cancel adding an item.|
+|                    |T2.1 Fill input with proper values but cancel before adding item.|
+|                    |T2.2 Verify the item is not populated in the item list.|
+|                    |T3: Add item with empty values.|
+|                    |T3.1 Fill input with blank values and add item.|
+|                    |T3.2 Verify the system handles exception and Owner is given error message.|
+|                    |T4: Add Item while offline.|
+|                    |T4.1 Fill input with proper values and add item.|
+|                    |T4.2 Verify the item is not populated in an online item list.|
+|                    |T4.3 When Owner is online, verify prompt is correct.|
+|                    |T4.4 When Owner confirms prompt, verify item is populated in item list.|
 |Include             ||                                                 
 |User Story          |01.01.01, 08.01.01|
 
@@ -40,7 +57,10 @@
 |Basic Flow          |1. The Owner clicks to view all his items.|
 |                    |2. The system displays a list of all of the Owner's items, with descriptions and status'.|
 |Exceptions          |	|
-|Include             ||                                                 
+|Test                |T1: View List Correctness|
+|                    |T1.1 Open a predetermined Owner item list. |
+|                    |T1.2 Verify that all items are displayed correctly.|
+|Include             || 
 |User Story          |01.02.01|
 
 |3                   |                                                      |
@@ -54,6 +74,9 @@
 |Basic Flow          |1. Owner clicks on a specific item to view.|
 |                    |2. The system displays the item with its description and status.|
 |Exceptions          |	|
+|Test                |T1: View Item Correctness|
+|                    |T1.1 Open a predetermined Owner item. |
+|                    |T1.2 Verify that all information is displayed correctly.|
 |Include             |ViewListofItems|                                                 
 |User Story          |01.03.01|
 
@@ -68,7 +91,21 @@
 |Basic Flow          |1. The Owner clicks on an item to edit.|
 |                    |2. The Owner edits the item.|
 |                    |3. The system then shows the item after the current changes.|
-|Exceptions          |	|
+|Exceptions          |1. Owner cancels editing an item. 	|
+|                    |1.1 System prompts for confirmation.|
+|                    |1.2 System returns Owner to previous page without editing values.|
+|                    |2. User enters blank value. 	|
+|                    |2.1 System displays error message.|
+|                    |2.2 Resume original flow.|
+|Test                |T1: Edit Item Correctness|
+|                    |T1.1 Fill input with proper values and edit item.|
+|                    |T1.2 Verify the item is edited in the item list.|
+|                    |T2: Cancel editing an item.|
+|                    |T2.1 Fill input with proper values but cancel before adding item.|
+|                    |T2.2 Verify the item is not edited in the item list.|
+|                    |T3: Replace item values with empty values.|
+|                    |T3.1 Fill input with blank values and edit item.|
+|                    |T3.2 Verify the system handles exception and Owner is given error message.|
 |Include             |ViewListofItems, ViewItem|                                                 
 |User Story          |01.04.01|
 
@@ -80,12 +117,22 @@
 |Trigger             |The user clicks to delete one of his items in his list of items.|
 |Precondition        |The user has items.|
 |Postcondition       |The selected item is deleted.|
-|Basic Flow          |1. The User clicks delete on one of his items.|
+|Basic Flow          |1. The Owner clicks delete on one of his items.|
+|                    |2. The System gives a confirmation prompt|
+|                    |2.1 On Yes, the item is deleted and removed from item list.|
+|                    |2.2 On No, the item is not deleted and Owner is returned to previous screen.|
 |Exceptions          |1. The current item is currently being borrowed by another user.<br>1.1. The system displays an error message and does not delete the item	|
+|Test                |T1: Delete Item Correctness|
+|                    |T1.1 Delete the item and confirm deletion.|
+|                    |T1.2 Verify the item is no longer populated in the item list.|
+|                    |T2: Cancel deleting an item.|
+|                    |T2.1 Delete item but cancel when prompted to confirm.|
+|                    |T2.2 Verify the item is still populated in the item list.|
+|                    |T3: Delete item being borrowed by another user.|
+|                    |T3.1 Verify Owner is given error message.|
+|                    |T3.2 Verify the item is still populated in the item list.|
 |Include             |ViewListofItems|                                                 
 |User Story          |01.05.01|
-
-
 
 ### Status
 |6                   |                                                      |
@@ -325,6 +372,9 @@
 |                    |2. The Owner sets the borrowed item to be available when returned.|
 |                    |3. When the item is returned, the system sets its status to available.|
 |Exceptions          ||
+|Test                |T1: Set Item to be available Correctness|
+|                    |T1.1 Set a borrowed item to be available when returned.|
+|                    |T1.2 Verify that when an item is returned, it is immediately set to available.|
 |Include             |ViewListofItems, ViewItemsBorrowed|                                                 
 |User Story          |07.01.01|
 
