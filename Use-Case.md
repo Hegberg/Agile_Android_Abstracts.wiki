@@ -246,7 +246,11 @@
 |Precondition        |Item that is being bid on exists and is available|
 |Postcondition       |A bidding request is sent to the owner, info is saved to past bids in the borrowers profile|
 |Basic Flow          |1.The borrower sets a bid amound (dollars per hour)<br>2.A notification is sent to the owner<br>3.The owner will either accept or decline|
-|Exceptions          |	|                                                 
+|Exceptions          |	|  
+|Test                |!T1-correctness|       |
+                     |---------------|:------------|
+                     | 1. opens available items|
+          
 |User Story          |05.01.01|
 
 
