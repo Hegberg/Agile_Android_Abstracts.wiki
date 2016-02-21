@@ -247,10 +247,7 @@
 |Postcondition       |A bidding request is sent to the owner, info is saved to past bids in the borrowers profile|
 |Basic Flow          |1.The borrower sets a bid amound (dollars per hour)<br>2.A notification is sent to the owner<br>3.The owner will either accept or decline|
 |Exceptions          |	|  
-|Test                |!T1-correctness|       |
-                     |---------------|:------------|
-                     | 1. opens available items|
-          
+|Test                |T12: Bid for item Correctness<br>T12.1: Views available bids <br> T12.2: Bids on the available item <br> T12.3: Verify bid has been made and notification has been sent to owner of item.
 |User Story          |05.01.01|
 
 
