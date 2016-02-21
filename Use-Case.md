@@ -247,7 +247,7 @@
 |Postcondition       |A bidding request is sent to the owner, info is saved to past bids in the borrowers profile|
 |Basic Flow          |1.The borrower sets a bid amound (dollars per hour)<br>2.A notification is sent to the owner<br>3.The owner will either accept or decline|
 |Exceptions          |	|  
-|Test                |T12: Bid for item Correctness<br>T12.1: Views available bids <br> T12.2: Bids on the available item <br> T12.3: Verify bid has been made and notification has been sent to owner of item.
+|Test                |T1: Bid for item Correctness<br>T1.1: Views available bids <br> T1.2: Bids on the available item <br> T1.3: Verify bid has been made and notification has been sent to owner of item.
 |User Story          |05.01.01|
 
 
@@ -261,6 +261,7 @@
 |Postcondition	     |On success, the description of past bids are displayed, owner username, and the bid|
 |Basic Flow 	     |1. The user clicks button to show all of the bids placed that have not been declined<br> 2.The system shows the borrower all pending bids|
 |Exception	     |1. No previous bids that are pending<br>1.1. The system will display message (No pending bids) and return|
+|Test                | T1: List pending bids correctness<br> T1.1: Make bids on items<br> T1.2: View these bids in pending bids folder
 |User Story          |05.02.01|
 
 |14	             |                                                                                                    |
