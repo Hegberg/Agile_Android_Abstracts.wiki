@@ -248,7 +248,7 @@
 |Basic Flow          |1.The borrower sets a bid amound (dollars per hour)<br>2.A notification is sent to the owner<br>3.The owner will either accept or decline|
 |Exceptions          |	|  
 |Test                |T1: Bid for item Correctness<br>T1.1: Views available bids <br> T1.2: Bids on the available item <br> T1.3: Verify bid has been made and notification has been sent to owner of item.
-|User Story          |05.01.01|
+|User Story          |05.01.01,05.03.01|
 
 
 |13	             |               |
@@ -274,7 +274,8 @@
 |Postcondition	     |Bid notification is sent to the owner|
 |Basic Flow	     | 1. A user places a bid on an item<br>2. The system sends a notification to the owner of that item|
 |Exceptions	     |  |
-|User Story          |05.03.01|
+|Test                |T1:Get notification correctness<br> T1.1: Make a bid on an item<br> T1.2: Check if notification sent to owner|
+|User Story          |05.03.01,05.01.01|
 
 |15	             |               |
 |--------------------|---------------|
@@ -379,4 +380,3 @@
 |                    |T1.2 Verify that when an item is returned, it is immediately set to available.|
 |Include             |ViewListofItems, ViewItemsBorrowed|                                                 
 |User Story          |07.01.01|
-
