@@ -66,19 +66,19 @@
 |3                   |                                                      |
 |--------------------|:----------------------------| 
 |Use Case Name       |ViewItem|
-|Participating Actors|Owner|
-|Goal                |Owner can view a specific item, and its description and status.|
-|Trigger             |Owner clicks on a specific item to view.|
+|Participating Actors|Owner, Borrower|
+|Goal                |A User can view a specific item, and its description and status.|
+|Trigger             |User clicks on a specific item to view.|
 |Precondition        |Specific item exists.|
-|Postcondition       |Owner sees the item, along with its description and status.|
+|Postcondition       |User sees the item, along with its description and status.|
 |Basic Flow          |1. Owner clicks on a specific item to view.|
 |                    |2. The system displays the item with its description and status.|
 |Exceptions          |	|
 |Test                |T1: View Item Correctness|
-|                    |T1.1 Open a predetermined Owner item. |
+|                    |T1.1 Open a predetermined item. |
 |                    |T1.2 Verify that all information is displayed correctly.|
 |Include             |ViewListofItems|                                                 
-|User Story          |01.03.01|
+|User Story          |01.03.01, 02.01.01|
 
 |4                   |                                                      |
 |--------------------|:----------------------------| 
@@ -134,24 +134,8 @@
 |Include             |ViewListofItems|                                                 
 |User Story          |01.05.01|
 
-### Status
-|6                   |                                                      |
-|--------------------|:----------------------------| 
-|Use Case Name       |View Status|
-|Participating Actors|Owner, Borrower|
-|Goal                |Owner and Borrower can see status of an item|
-|Trigger             |None|
-|Precondition        |Item that is being looked at exists|
-|Postcondition       |None|
-|Basic Flow          |1. The system shows the Owner and/or the Borrower the status of an item|
-|Exceptions          |	|
-|Include             ||                                                 
-|User Story          |02.01.01|
-
-
-
 ### UserProfile
-|7                   |                                                      |
+|6                   |                                                      |
 |--------------------|:----------------------------| 
 |Use Case Name       |Create Profile|
 |Participating Actors|Owner|
@@ -163,14 +147,32 @@
 |                    |2. The user selects to create a profile|
 |                    |3. The user enters a unique username and contact information|
 |                    |4. The system creates the new profile|
-|Exceptions          |Usernames cannot be duplicates|
-|                    |Contact information needs to be in proper format|
+|Exceptions          |1. Inputted username already exists.|
+|                    |1.1 System display's an error message, returns User to input page without creating user..|
+|                    |2. Contact information inputted not in proper format|
+|                    |2.1 System display's an error message, returns User to input page without creating user..|
+|Test                |T1: Add User Correctness|
+|                    |T1.1 Fill input with proper values and add User.|
+|                    |T1.2 Verify the User is created.|
+|                    |T2: Cancel adding a User.|
+|                    |T2.1 Fill input with proper values but cancel before adding User.|
+|                    |T2.2 Verify the User is not populated in the item list.|
+|                    |T3: Add item with empty values.|
+|                    |T3.1 Fill input with blank values and add user.|
+|                    |T3.2 Verify the system handles exception and User is given error message.|
+|                    |T3.3 Verify User is not added.|
+|                    |T4.1 Fill input with improper values and add user.|
+|                    |T4.2 Verify the system handles exception and User is given error message.|
+|                    |T4.3 Verify User is not added.|
+|                    |T5.1 Fill username with a username already added and add user.|
+|                    |T5.2 Verify the system handles exception and User is given error message.|
+|                    |T5.3 Verify User is not added.|
 |Include             ||                                                
 |User Story          |03.01.01|
 
 
 
-|8                   |                                                      |
+|7                   |                                                      |
 |--------------------|:----------------------------| 
 |Use Case Name       |Edit Profile|
 |Participating Actors|Owner|
@@ -181,13 +183,27 @@
 |Basic Flow          |1. The Owner selects the Edit Profile option in My Profile|
 |                    |2. The Owner changes any of their contact information|
 |                    |3. The system updates any changed contact information|
-|Exceptions          |Contact information needs to be in proper format|
+|Exceptions          |2. Contact information inputted not in proper format|
+|                    |2.1 System display's an error message, returns owner to input page without editing information.|
+|Test                |T1: Edit User Correctness|
+|                    |T1.1 Fill contact information with proper values and edit Owner.|
+|                    |T1.2 Verify the contact information is edited.|
+|                    |T2: Cancel editing a User.|
+|                    |T2.1 Fill input with proper values but cancel before editing User.|
+|                    |T2.2 Verify the contact information is not edited.|
+|                    |T3: Edit item with empty values.|
+|                    |T3.1 Fill input with blank values and edit user.|
+|                    |T3.2 Verify the system handles exception and User is given error message.|
+|                    |T3.3 Verify User is not edited.|
+|                    |T4.1 Fill input with improper values and edit user.|
+|                    |T4.2 Verify the system handles exception and User is given error message.|
+|                    |T4.3 Verify User is not edited.|
 |Include             ||                                                
 |User Story          |03.02.01|
 
 
 
-|9                   |                                                      |
+|8                   |                                                      |
 |--------------------|:----------------------------| 
 |Use Case Name       |Retrieve Profile Information|
 |Participating Actors|User|
@@ -198,46 +214,41 @@
 |Basic Flow          |1. The User selects the Username that they want the Contact Information for|
 |                    |2. The selected Users Contact Information is displayed|
 |Exceptions          ||
+|Test                |T1: View Profile Correctness|
+|                    |T1.1 Open a predetermined User. |
+|                    |T1.2 Verify that all information is displayed correctly.|
 |Include             ||                                                
 |User Story          |03.03.01|
 
 
 ###Searching
-|10                  |                                                      |
+|9                 |                                                      |
 |--------------------|:----------------------------| 
-|Use Case Name       |Keyword Search|
+|Use Case Name       |Search|
 |Participating Actors|User|
-|Goal                |User can search through Non-Borrowed items with keywords|
+|Goal                |User can search through Non-Borrowed items with keywords, or view all Non-Borrowed items.|
 |Trigger             |User presses button to search|
-|Precondition        |User enters a set of Keywords to search with|
+|Precondition        |User enters a set of Keywords to search with, or leaves input blank|
 |Postcondition       |User gets list of Non-Borrowed items whose description contains all the keywords.|
 |Basic Flow          |1. The User enters keywords to search|
 |                    |2. The User presses the search button|
-|                    |3. The system shows list of Non-Borrowed whose description contains all the keywords.|
+|                    |3. The system shows list of Non-Borrowed whose description contains all the keywords, or returns all Non-Borrowed items if no keywords entered.|
 |Exceptions          ||
-|Include             |ListOfAllItems|                                                
-|User Story          |04.01.01|
-
-
-
-|11                  |                                                      |
-|--------------------|:----------------------------| 
-|Use Case Name       |No Keyword Search|
-|Participating Actors|User|
-|Goal                |User can search through all Non-Borrowed items|
-|Trigger             |User presses button to search|
-|Precondition        |No keywords entered|
-|Postcondition       |User gets list of all Non-Borrowed items with their description, owner username, and status.|
-|Basic Flow          |1. The User presses the search button while leaving the keyword field blank|
-|                    |2. The system shows list of Non-Borrowed items with their description, owner username, and status.|
-|Exceptions          ||
-|Include             |ListOfAllItems|                                                
-|User Story          |04.02.01|
-
+|Tests               |1. Proper keyword case.|
+|                    |1.1 User fills input with keywords that match non-borrowed and borrowed items.|
+|                    |1.2 When searched, verify system only display's non-borrowed items.|
+|                    |2. No keyword case.|
+|                    |2.1 User searches without inputting keywords.|
+|                    |2.2 Verify system display's all non-borrowed items.|
+|                    |3. Keyword with no match case.|
+|                    |3.1 User searches using keywords that have no match.|
+|                    |3.2 Verify no items are displayed.|
+|Include             |ViewItems|                                                
+|User Story          |04.01.01, 04.02.01|
 
 ### Bidding
 
-|12                  |                                                        |
+|10                  |                                                        |
 |--------------------|:----------------------------| 
 |Use Case Name       |BidForItem|
 |Participating Actors|Borrower|
@@ -245,13 +256,13 @@
 |Trigger             |Borrower chooses the amount to bid (dollars per hour)|
 |Precondition        |Item that is being bid on exists and is available|
 |Postcondition       |A bidding request is sent to the owner, info is saved to past bids in the borrowers profile|
-|Basic Flow          |1.The borrower sets a bid amound (dollars per hour)<br>2.A notification is sent to the owner<br>3.The owner will either accept or decline|
+|Basic Flow          |1.The borrower sets a bid amount (dollars per hour)<br>2.A notification is sent to the owner<br>3.The owner will either accept or decline|
 |Exceptions          |	|  
 |Test                |T1: Bid for item Correctness <br>T1.1: Views available bids <br>T1.2: Bids on the available item <br>T1.3: Verify bid has been made and notification has been sent to owner of item.
 |User Story          |05.01.01,05.03.01|
 
 
-|13	             |               |
+|11	             |               |
 |--------------------|---------------|
 |Use Case Name	     |PendingBids|
 |Participating Actors|Borrower|
@@ -264,7 +275,7 @@
 |Test                |T1: List pending bids Correctness<br>T1.1: Populate items to bid on<br>T1.2: Make bids on items<br>T1.3: View these bids in pending bids of the bider.
 |User Story          |05.02.01|
 
-|14	             |                                                                                                    |
+|12	             |                                                                                                    |
 |--------------------|-------------------------------------------------------------------------------------|
 |Use Case Name	     |GetBidNotification|
 |Participating Actors|Owner|
@@ -277,7 +288,7 @@
 |Test                |T1:Get notification Correctness <br>T1.1: Populate items to bid on<br>T1.2:Make a bid on an item<br>T1.3: Check if notification sent to owner|
 |User Story          |05.03.01,05.01.01|
 
-|15	             |               |
+|13	             |               |
 |--------------------|---------------|
 |Use Case Name	     |ListItemsBidded|
 |Participating Actors|Owners|
@@ -290,7 +301,7 @@
 |Test                |T1: List items bided-Correctness <br>T1.1: Populate list with items<br>T1.2: Display the items
 |User Story          |05.04.01|
 
-|16	             |               |
+|14	             |               |
 |--------------------|---------------|	
 |Use Case Name	     |ViewItemBidded |
 |Participating Actors|Owner |
@@ -304,7 +315,7 @@
 |User Story          |05.05.01|
 
 
-|17	             |               |
+|15	             |               |
 |--------------------|---------------|
 |Use Case Name	     |AcceptBid|
 |Participating Actors|Owner|
@@ -320,7 +331,7 @@
 
 
 
-|18	             |               |
+|16	             |               |
 |--------------------|---------------|
 |Use Case Name	     |DeclineBid                                                                                          .|
 |Participating Actors|Owner|
@@ -336,7 +347,7 @@
 
 
 ### Borrowed
-|19                  |               |
+|17                  |               |
 |--------------------|---------------|
 |Use Case Name	     |ViewBorrowedItems|
 |Participating Actors|Borrower| 
@@ -349,7 +360,7 @@
 |Test                |T1: View Borrowed Items - Correctness<br>T1.1: Populate items to bid on<br>T1.2: View items to bid on<br>T1.3: Bid on item<br>T1.4: Notification sent<br>T1.5: Accept Bid<br>T1.6: Status of item is set to borrowed<br>T1.7: All other bids are set to declined<br>T1.8: Borrower views the items borrowed. This item comes up in list
 |User Story          |06.01.01|
 
-|20	             |               |
+|18             |               |
 |--------------------|---------------|	
 |Use Case Name	     |ViewItemsBorrowed
 |Participating Actors|Owner
@@ -363,7 +374,7 @@
 |User Story          |06.02.01|
 
 ### Returning
-|21                  |                                                      |
+|19                  |                                                      |
 |--------------------|:----------------------------| 
 |Use Case Name       |MakeAvailable|
 |Participating Actors|Owner|
