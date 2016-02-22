@@ -274,7 +274,7 @@
 |Postcondition	     |Bid notification is sent to the owner|
 |Basic Flow	     | 1. A user places a bid on an item<br>2. The system sends a notification to the owner of that item|
 |Exceptions	     |  |
-|Test                |# T1:Get notification Correctness <br>T1.1: Populate items to bid on<br>T1.2:Make a bid on an item<br>T1.3: Check if notification sent to owner|
+|Test                |T1:Get notification Correctness <br>T1.1: Populate items to bid on<br>T1.2:Make a bid on an item<br>T1.3: Check if notification sent to owner|
 |User Story          |05.03.01,05.01.01|
 
 |15	             |               |
@@ -287,7 +287,7 @@
 |Postcondition	     |A list of items and the bid amount is displayed|
 |Basic Flow	     |1.The owner will click the view items button<br>2.The list of items with bids will be displayed       |
 |Exceptions	     |1. The owner has no items<br>1.1. The system displays an error message and returns to main screen    |
-|Test                |# T1: List items bided-Correctness <br>T1.1: Populate list with items<br>T1.2: Display the items
+|Test                |T1: List items bided-Correctness <br>T1.1: Populate list with items<br>T1.2: Display the items
 |User Story          |05.04.01|
 
 |16	             |               |
@@ -346,7 +346,7 @@
 |Postcondition	     |Items are displayed|
 |Basic Flow	     |1. The borrower chooses to view the items they are borrowing<br>2. Items are displayed with its description, owner and username|
 |Exceptions	     |1. If the borrower has no items being borrowed <br>1.1.The system will display a message and return to main menu|
-|Test                |### T1: View Borrowed Items - Correctness<br>T1.1: Populate items to bid on<br>T1.2: View items to bid on<br>T1.3: Bid on item<br>T1.4: Notification sent<br>T1.5: Accept Bid<br>T1.6: Status of item is set to borrowed<br>T1.7: All other bids are set to declined<br>T1.8: Borrower views the items borrowed. This item comes up in list
+|Test                |T1: View Borrowed Items - Correctness<br>T1.1: Populate items to bid on<br>T1.2: View items to bid on<br>T1.3: Bid on item<br>T1.4: Notification sent<br>T1.5: Accept Bid<br>T1.6: Status of item is set to borrowed<br>T1.7: All other bids are set to declined<br>T1.8: Borrower views the items borrowed. This item comes up in list
 |User Story          |06.01.01|
 
 |20	             |               |
