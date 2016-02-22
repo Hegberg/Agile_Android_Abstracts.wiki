@@ -247,7 +247,7 @@
 |Postcondition       |A bidding request is sent to the owner, info is saved to past bids in the borrowers profile|
 |Basic Flow          |1.The borrower sets a bid amound (dollars per hour)<br>2.A notification is sent to the owner<br>3.The owner will either accept or decline|
 |Exceptions          |	|  
-|Test                |# T1: Bid for item Correctness <br>T1.1: Views available bids <br> T1.2: Bids on the available item <br> T1.3: Verify bid has been made and notification has been sent to owner of item.
+|Test                |T1: Bid for item Correctness <br>T1.1: Views available bids <br>T1.2: Bids on the available item <br>T1.3: Verify bid has been made and notification has been sent to owner of item.
 |User Story          |05.01.01,05.03.01|
 
 
@@ -261,7 +261,7 @@
 |Postcondition	     |On success, the description of past bids are displayed, owner username, and the bid|
 |Basic Flow 	     |1. The user clicks button to show all of the bids placed that have not been declined<br> 2.The system shows the borrower all pending bids|
 |Exception	     |1. No previous bids that are pending<br>1.1. The system will display message (No pending bids) and return|
-|Test                | #T1: List pending bids Correctness<br> T1.1: Populate items to bid on<br> T1.2: Make bids on items<br> T1.3: View these bids in pending bids of the bider.
+|Test                |T1: List pending bids Correctness<br>T1.1: Populate items to bid on<br>T1.2: Make bids on items<br>T1.3: View these bids in pending bids of the bider.
 |User Story          |05.02.01|
 
 |14	             |                                                                                                    |
@@ -274,7 +274,7 @@
 |Postcondition	     |Bid notification is sent to the owner|
 |Basic Flow	     | 1. A user places a bid on an item<br>2. The system sends a notification to the owner of that item|
 |Exceptions	     |  |
-|Test                |# T1:Get notification Correctness <br> T1.1: Populate items to bid on<br> T1.2:Make a bid on an item<br> T1.3: Check if notification sent to owner|
+|Test                |# T1:Get notification Correctness <br>T1.1: Populate items to bid on<br>T1.2:Make a bid on an item<br>T1.3: Check if notification sent to owner|
 |User Story          |05.03.01,05.01.01|
 
 |15	             |               |
@@ -287,7 +287,7 @@
 |Postcondition	     |A list of items and the bid amount is displayed|
 |Basic Flow	     |1.The owner will click the view items button<br>2.The list of items with bids will be displayed       |
 |Exceptions	     |1. The owner has no items<br>1.1. The system displays an error message and returns to main screen    |
-|Test                |# T1: List items bided-Correctness <br>T1.1: Populate list with items<br> T1.2: Display the items
+|Test                |# T1: List items bided-Correctness <br>T1.1: Populate list with items<br>T1.2: Display the items
 |User Story          |05.04.01|
 
 |16	             |               |
@@ -300,7 +300,7 @@
 |Postcondition	     |The items information is displayed|
 |Basic Flow	     |1. The user clicks on an item that they have put up for a bid<br>2.The system displays the items information|
 |Include	     |ListItemsBidded|
-|Test                |# T1: View individual item bided - Correctness <br>T1.1: Populate items to bid on<br>T1.2: View list of items to bid on<br>#T1.3: Able to view single item in the list with detail 
+|Test                |T1: View individual item bided - Correctness <br>T1.1: Populate items to bid on<br>T1.2: View list of items to bid on<br>T1.3: Able to view single item in the list with detail 
 |User Story          |05.05.01|
 
 
@@ -314,7 +314,7 @@
 |Postcondition	     |The bid is accepted. The status of the item is changed to borrowed. All other bids are declined      |
 |Basic Flow	     |1.The user views the item and its bids<br>2.The user is faced with accept or decline bid<br>3.The owner accepts the trade<br>4.The system creates the transaction|
 |Include             |ViewItemBidded,DeclineBid, BidForItem|
-|Test                |# T1: Accept bid - Correctness<br>T1.1: Populate items to bid on<br>T1.2: View items to bid on<br>T1.3: Bid on item<br>T1.4: Notification sent<br>T1.5: Accept Bid<br>T1.6: Status of item is set to borrowed<br>T1.7: All other bids are set to declined
+|Test                |T1: Accept bid - Correctness<br>T1.1: Populate items to bid on<br>T1.2: View items to bid on<br>T1.3: Bid on item<br>T1.4: Notification sent<br>T1.5: Accept Bid<br>T1.6: Status of item is set to borrowed<br>T1.7: All other bids are set to declined
 |User Story          |05.06.01|
 
 
@@ -330,14 +330,8 @@
 |Postcondition	     |The bid is declined|
 |Basic Flow	     |1.The user views the item and its bids <br>2.The user is faced with accept or decline bid <br>3.The owner declines the trade <br>4.The system sends status of bid to borrower|
 |Include	     |ViewItemBidded, StatusBid|
-|Test                |# T1: Decline bid - Correctness<br>T1.1: Populate items to bid on<br>T1.2: View items to bid on<br>T1.3: Bid on item<br>T1.4: Notification sent<br>T1.5: Decline Bid<br>T1.6: Status of item is unchanged<br>T1.7: System sends notification to bider of decline.
+|Test                |T1: Decline bid - Correctness<br>T1.1: Populate items to bid on<br>T1.2: View items to bid on<br>T1.3: Bid on item<br>T1.4: Notification sent<br>T1.5: Decline Bid<br>T1.6: Status of item is unchanged<br>T1.7: System sends notification to bider of decline.
 |User Story          |05.07.01|
-
-
-
-
-
-
 
 
 
@@ -352,7 +346,7 @@
 |Postcondition	     |Items are displayed|
 |Basic Flow	     |1. The borrower chooses to view the items they are borrowing<br>2. Items are displayed with its description, owner and username|
 |Exceptions	     |1. If the borrower has no items being borrowed <br>1.1.The system will display a message and return to main menu|
-|Test                |# T1: View Borrowed Items - Correctness<br>T1.1: Populate items to bid on<br>T1.2: View items to bid on<br>T1.3: Bid on item<br>T1.4: Notification sent<br>T1.5: Accept Bid<br>T1.6: Status of item is set to borrowed<br>T1.7: All other bids are set to declined<br>T1.8: Borrower views the items borrowed. This item comes up in list
+|Test                |### T1: View Borrowed Items - Correctness<br>T1.1: Populate items to bid on<br>T1.2: View items to bid on<br>T1.3: Bid on item<br>T1.4: Notification sent<br>T1.5: Accept Bid<br>T1.6: Status of item is set to borrowed<br>T1.7: All other bids are set to declined<br>T1.8: Borrower views the items borrowed. This item comes up in list
 |User Story          |06.01.01|
 
 |20	             |               |
@@ -365,11 +359,11 @@
 |Postcondition	     |The items are displayed|
 |Basic Flow	     |1. The owner chooses to display the items they have being borrowed.<br>2. Items are displayed with its description, owner name and username|
 |Exceptions	     |1.If the owner has no items being borrowed <br> 1.1. The system will display a message and return to main menu|
-|Test                |# T1: View Items Borrowed - Correctness<br>T1.1: Populate items to bid on<br>T1.2: View items to bid on<br>T1.3: Bid on item<br>T1.4: Notification sent<br>T1.5: Accept Bid<br>T1.6: Status of item is set to borrowed<br>T1.7: All other bids are set to declined<br>T1.8: Owner views the items borrowed. This item comes up in list
+|Test                |T1: View Items Borrowed - Correctness<br>T1.1: Populate items to bid on<br>T1.2: View items to bid on<br>T1.3: Bid on item<br>T1.4: Notification sent<br>T1.5: Accept Bid<br>T1.6: Status of item is set to borrowed<br>T1.7: All other bids are set to declined<br>T1.8: Owner views the items borrowed. This item comes up in list
 |User Story          |06.02.01|
 
 ### Returning
-|21                   |                                                      |
+|21                  |                                                      |
 |--------------------|:----------------------------| 
 |Use Case Name       |MakeAvailable|
 |Participating Actors|Owner|
