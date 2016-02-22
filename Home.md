@@ -7,3 +7,4 @@
 * [Release Plan](https://github.com/Hegberg/Agile_Android_Abstracts/wiki/Release-Plan)
 * [StoryBoard](https://github.com/Hegberg/Agile_Android_Abstracts/wiki/Storyboard)
 * [Use Cases](https://github.com/Hegberg/Agile_Android_Abstracts/wiki/Use-Case)
+* [UML Diagram](https://github.com/Hegberg/Agile_Android_Abstracts/wiki/UML-Diagram)
