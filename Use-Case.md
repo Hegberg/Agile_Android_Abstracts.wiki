@@ -19,6 +19,7 @@
 |Postcondition       |Item is added to Owner's list of items|
 |Basic Flow          |1. The Owner adds an item.|
 |                    |2. The Owner inputs a description of the item.|
+|                    |3. The Owner can optionally attach an image to the item.|
 |Exceptions          |1. The Owner inputs a blank item name.|
 |                    |1.1 The Systems tells the Owner that they must have a name, and then goes back to the input field.|
 |                    |2. The Owner inputs a blank description. |
@@ -29,6 +30,8 @@
 |                    |4. The Owner cancels adding an item.|
 |                    |4.1 System prompts for confirmation.|
 |                    |4.2 System returns Owner to previous screen.|
+|                    |5. The Owner adds an image larger than 65536 bytes|
+|                    |5.1 The system raises exception and does not upload the image.|
 |Test                |T1: Add Item Correctness|
 |                    |T1.1 Fill input with proper values and add item.|
 |                    |T1.2 Verify the item is populated in the item list.|
@@ -43,8 +46,15 @@
 |                    |T4.2 Verify the item is not populated in an online item list.|
 |                    |T4.3 When Owner is online, verify prompt is correct.|
 |                    |T4.4 When Owner confirms prompt, verify item is populated in item list.|
+|                    |T5: Add an image smaller than 65536 bytes.|
+|                    |T5.1: Add an image that is smaller than 65536 bytes.|
+|                    |T5.2: Verify the image is uploaded.|
+|                    |T6: Add an image larger than 65536 bytes.|
+|                    |T6.1: Add an image that is larger than 65536 bytes.|
+|                    |T6.2: Verify that the Owner is given error message.|
+|                    |T6.3: Verify that the image is not uploaded.|
 |Include             ||                                                 
-|User Story          |01.01.01, 08.01.01|
+|User Story          |01.01.01, 08.01.01, 09.01.01, 09.04.01|
 
 |2                   |                                                      |
 |--------------------|:----------------------------| 
@@ -73,12 +83,24 @@
 |Postcondition       |User sees the item, along with its description and status.|
 |Basic Flow          |1. Owner clicks on a specific item to view.|
 |                    |2. The system displays the item with its description and status.|
+|                    |3. If the item has an image, the image should be displayed.|
+|                    |4. If the item is currently being borrowed, and the borrower or owner is viewing the item, show pickup geolocation. 
 |Exceptions          |	|
-|Test                |T1: View Item Correctness|
-|                    |T1.1 Open a predetermined item. |
+|Test                |T1: View Item Correctness Without Image|
+|                    |T1.1 Open a predetermined item that does not have an attached image. |
 |                    |T1.2 Verify that all information is displayed correctly.|
+|                    |T2: View Item Correctness With Image|
+|                    |T2.1 Open a predetermined item that does have an attached image. |
+|                    |T2.2 Verify that all information is displayed correctly.|
+|                    |T3: View Item Correctness When Borrowed|
+|                    |T3.1: A Borrower views an item that (s)he is borrowing.|
+|                    |T3.2: Verify geolocation is displayed and correct.|
+|                    |T4.1: A Owner views an item that (s)he is lending.|
+|                    |T4.2: Verify geolocation is displayed and correct.|
+|                    |T4.1: A User views an item that is not theirs and is currently borrowed but not by them.|
+|                    |T3.2: Verify geolocation is not displayed.|
 |Include             |ViewListofItems|                                                 
-|User Story          |01.03.01, 02.01.01|
+|User Story          |01.03.01, 02.01.01, 09.03.01, 10.02.01 |
 
 |4                   |                                                      |
 |--------------------|:----------------------------| 
@@ -97,6 +119,8 @@
 |                    |2. User enters blank value. 	|
 |                    |2.1 System displays error message.|
 |                    |2.2 Resume original flow.|
+|                    |5. The Owner adds or replaces an image with an image larger than 65536 bytes|
+|                    |5.1 The system raises exception and does not upload the image.|
 |Test                |T1: Edit Item Correctness|
 |                    |T1.1 Fill input with proper values and edit item.|
 |                    |T1.2 Verify the item is edited in the item list.|
@@ -106,8 +130,15 @@
 |                    |T3: Replace item values with empty values.|
 |                    |T3.1 Fill input with blank values and edit item.|
 |                    |T3.2 Verify the system handles exception and Owner is given error message.|
+|                    |T4: Add or replace an image with an image smaller than 65536 bytes.|
+|                    |T5.1: Add or replace an image with an image that is smaller than 65536 bytes.|
+|                    |T5.2: Verify the image is uploaded.|
+|                    |T6: Add or replace an image with an image larger than 65536 bytes.|
+|                    |T6.1: Add or replace an image with an image that is larger than 65536 bytes.|
+|                    |T6.2: Verify that the Owner is given error message.|
+|                    |T6.3: Verify that the image is not uploaded.|
 |Include             |ViewListofItems, ViewItem|                                                 
-|User Story          |01.04.01|
+|User Story          |01.04.01, 09.02.01, 09.04.01|
 
 |5                   |                                                      |
 |--------------------|:----------------------------| 
@@ -323,10 +354,10 @@
 |Trigger	     |The owner accepts the bid|
 |Precondition	     |The item exists and has a bid placed by a borrower|
 |Postcondition	     |The bid is accepted. The status of the item is changed to borrowed. All other bids are declined      |
-|Basic Flow	     |1.The user views the item and its bids<br>2.The user is faced with accept or decline bid<br>3.The owner accepts the trade<br>4.The system creates the transaction|
+|Basic Flow	     |1.The user views the item and its bids<br>2.The user is faced with accept or decline bid<br>3.The owner accepts the trade<br>4. The owner inputs a geo location of where to pick up the item<br>5. The system creates the transaction|
 |Include             |ViewItemBidded,DeclineBid, BidForItem|
 |Test                |T1: Accept bid - Correctness<br>T1.1: Populate items to bid on<br>T1.2: View items to bid on<br>T1.3: Bid on item<br>T1.4: Notification sent<br>T1.5: Accept Bid<br>T1.6: Status of item is set to borrowed<br>T1.7: All other bids are set to declined
-|User Story          |05.06.01|
+|User Story          |05.06.01, 10.01.01|
 
 
 
