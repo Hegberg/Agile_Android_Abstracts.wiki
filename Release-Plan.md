@@ -71,3 +71,15 @@ Finished by Mar 30 2016 - As a Owner I should be able to
 * Test app extensively to make sure is working properly
 
 ##Future Release Plan
+
+###Clean up Aesthetics
+* Current Aesthetics not always concise and work well with all devices, would like to make more pleasing to the eye and easy to navigate
+
+###Item Categories
+* Current items all thrown together, create categories for items to be a part of so other users can easily find what type of items they are looking for
+
+###Load Images from the phone
+* Images are only able to be captured currently, would like user to be able to upload an image instead of having to take an image when they add the item.
+
+###Communicate between users
+* Users can only currently bid on items and gather the other users contact information. would like them to be able to communicate within the app for ease of use.
