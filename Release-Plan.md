@@ -2,6 +2,7 @@
 1. [Project Part 3](https://github.com/Hegberg/Agile_Android_Abstracts/wiki/Release-Plan#project-part-3)
 2. [Project Part 4](https://github.com/Hegberg/Agile_Android_Abstracts/wiki/Release-Plan#project-part-4)
 3. [Project Part 5](https://github.com/Hegberg/Agile_Android_Abstracts/wiki/Release-Plan#project-part-5)
+3. [Future Release Plan](https://github.com/Hegberg/Agile_Android_Abstracts/wiki/Release-Plan#future-release-plan)
 
 ##Release Plan
 
@@ -68,3 +69,5 @@ Finished by Mar 30 2016 - As a Owner I should be able to
 * Clean up code
 * Deal with any extra requirements or functionalities we'd like to add
 * Test app extensively to make sure is working properly
+
+##Future Release Plan
