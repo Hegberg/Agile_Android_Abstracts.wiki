@@ -23,4 +23,4 @@
 ##Pending Offer - Accept/Decline Page
 ![8_pendingoffer2](https://cloud.githubusercontent.com/assets/6673591/14257808/a56962f0-fa5c-11e5-90e1-fbb740123589.png)
 ##Blacklist Page
-![9_blacklist](https://cloud.githubusercontent.com/assets/6673591/14257809/a573e644-fa5c-11e5-92fe-0573bd02bd0c.png)
+![9_blacklist](https://cloud.githubusercontent.com/assets/6673591/14258136/4549690e-fa5e-11e5-8f7f-b77c1fc0c19f.png)
