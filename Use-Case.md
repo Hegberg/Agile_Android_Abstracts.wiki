@@ -6,6 +6,7 @@
 5. [Bidding](https://github.com/Hegberg/Agile_Android_Abstracts/wiki/Use-Case#bidding)
 6. [Borrowed](https://github.com/Hegberg/Agile_Android_Abstracts/wiki/Use-Case#borrowed)
 7. [Returning](https://github.com/Hegberg/Agile_Android_Abstracts/wiki/Use-Case#returning)
+8. [Blacklist](https://github.com/Hegberg/Agile_Android_Abstracts/wiki/Use-Case#Blacklist)
 
 
 ### Things
@@ -422,3 +423,24 @@
 |                    |T1.2 Verify that when an item is returned, it is immediately set to available.|
 |Include             |ViewListofItems, ViewItemsBorrowed|                                                 
 |User Story          |07.01.01|
+
+### Blacklist
+|20                  |                                                      |
+|--------------------|:----------------------------| 
+|Use Case Name       |MakeAvailable|
+|Participating Actors|Owner|
+|Goal                |A user can blacklist another user, and never see any of that user's items until the blacklist is removed.|
+|Trigger             |A user selects another user in the blacklist function.|
+|Precondition        |Item exists, is currently borrowed, and the Owner owns the item.|
+|Postcondition       || 
+|Basic Flow          |1. The User selects another user to blacklist.|
+|                    |2. The selected user is now added to the current user's blacklist.|
+|                    |3. When the selected user is removed from the blacklist, the current user can now see his items.|
+|Exceptions          ||
+|Test                |T1: Blacklist Correctness|
+|                    |T1.1 Select a user and blacklist him.|
+|                    |T1.2 Verify that no items of blacklisted user appear in search results.|
+|                    |T1.3 Remove the user from blacklist.|
+|                    |T1.2 Verify that that the items of the un-blacklisted user appear in search results.|
+|Include             |Search|                                                 
+|User Story          |Wow|
